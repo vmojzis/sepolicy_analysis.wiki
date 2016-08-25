@@ -5,6 +5,6 @@ This repository contains tool designed to help increase the quality of SELinux p
 
 ## Quick Links
 
-[About](About) 
+[About](About)  | [Roadmap / Development](Roadmap)
 
 An introduction to the project and information on how stay up to date or to contact developers. | Roadmap of planned features and modules currently in development.
