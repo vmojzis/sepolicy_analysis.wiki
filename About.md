@@ -1,7 +1,7 @@
 Due to practical reasons SELinux policy (type enforcement) does not adhere to any formal model that would ensure complete security of target system. This means that security issues can be present and their existence goes unseen unless someone manages to exploit them. Such issues can be caused by:
-*Overly relaxed policy modules
-*Unintended side effects of attribute/macro use
-*Unforeseen module interactions
+* Overly relaxed policy modules
+* Unintended side effects of attribute/macro use
+* Unforeseen module interactions
 
 Encapsulation and interdependence of policy statements together with policy size make manual analysis difficult and extremely time consuming. This project aims at automation of policy analysis leading to simplification of proactive security approach.
 
