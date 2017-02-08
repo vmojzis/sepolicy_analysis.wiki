@@ -2,7 +2,7 @@ Welcome to the **sepolicy_analysis** wiki!
 
 [![License](https://img.shields.io/github/license/dkopecek/usbguard.svg)](https://github.com/vmojzis/sepolicy_analysis/blob/master/COPYING.txt)
 
-This repository contains tool designed to help increase the quality of SELinux policy by identifying possibly dangerous permission pathways, simplifying regression testing and evaluating CVE (Common Vulnerabilities and Exposures).
+This repository contains tool designed to help increase the quality of SELinux policy by identifying possibly dangerous permission pathways, simplifying regression testing and visualizing parts of the policy.
 
 
 ## Quick Links
