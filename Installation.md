@@ -13,8 +13,8 @@
   * python3-PyQt5
   * redhat-rpm-config (qpol compilation)
 
-## Setup
-You need to have [SETools v4](https://github.com/TresysTechnology/setools) package (locally) installed including all dependencies (using python 3). Use commit faaf1a5b64e2e596bf94e5d31e81e834f1d5f764 or older (newer versions are not tested with this project).
+## Setup (Does not apply for packaged version)
+You need to have [SETools v4](https://github.com/TresysTechnology/setools) package installed including all dependencies (using python 3). Use commit faaf1a5b64e2e596bf94e5d31e81e834f1d5f764 or older (newer versions are not tested with this project).
 
 SETools v4 should be inside this project folder under "setools" (otherwise edit the include statement in "policy_data_collection.py")
 
