@@ -43,6 +43,7 @@ Open in [Gephi](https://gephi.org/).
 In "Layout" tab select "Force Atlas" from the drop down menu, set "Repulsion strength" to 2000 and run it.
 Use "Show node labels" button (black letter T on the bottom of the screen) and adjust their sizes using adjacent slider. Edge labels can be shown using adjacent button (white letter T).
 Edge labels contain permissions (or permission sets) concerning adjacent nodes. More thorough tutorial will be added soon.
+For more details please see this [video tutorial](https://www.youtube.com/watch?v=gU4nDqc8PUM).
 ***
 
 ### Contact developers
